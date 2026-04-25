@@ -9,27 +9,62 @@
 </head>
 
 <body>
-    <section class="">
-        <div class="flex max-w-[1300px] m-auto justify-between items-center p-4">
-            <div> <a href="../index.html"><img src="./Лого.png" alt=""></a> </div>
-            <div class="lg:flex hidden gap-6"> <a href="#">Как покупать</a> <a href="./s3.html">Распродажи</a> <a href="./s4.html">Цены</a>
-                <a href="./s5.html">Помощь</a> <a href="">Бонусы </a> <a href="">Блог</a> <a href=""> Магазины</a>
-            </div>
-            <div class=" flex items-center gap-5"><img c src="./Вход.png" alt=""
-                    class="w-[73px] h-[28px] lg:block hidden"> <button
-                    class="bg-[#00D981] text-[white] p-4 rounded-[36px] w-[170px] h-[58px]">Связаться с нами</button>
-            </div>
-        </div>
-    </section>
-    <div class="space-y-24 py-12 px-4 bg-white font-sans text-[#2D2D2D]">
+   
+<header class="bg-white shadow">
+  <div class="max-w-[1300px] mx-auto flex justify-between items-center p-4">
 
-    <section class="max-w-[1300px] mx-auto rounded-[40px] bg-gradient-to-r from-[#5B52A3] to-[#40B8EA] overflow-hidden relative min-h-[350px] flex items-center shadow-xl">
+ 
+    <a href="../index.html">
+      <img src="./Лого.png" alt="logo" class="h-10">
+    </a>
+
+    <nav class="hidden lg:flex gap-6 font-medium">
+      <a href="#">Как покупать</a>
+      <a href="./s3.html">Распродажи</a>
+      <a href="./s4.html">Цены</a>
+      <a href="./s5.html">Помощь</a>
+      <a href="./s6.html">Бонусы</a>
+      <a href="#">Блог</a>
+      <a href="#">Магазины</a>
+    </nav>
+
+  
+    <div class="flex items-center gap-4">
+
+     
+      <img src="./Вход.png" alt="login" class="hidden lg:block w-[73px] h-[28px]">
+
+    
+      <button class="bg-[#00D981] text-white px-6 py-3 rounded-full">
+        Связаться
+      </button>
+
+    
+      <button id="menuBtn" class="lg:hidden text-2xl">
+        ☰
+      </button>
+    </div>
+
+  </div>
+
+  <div id="mobileMenu" class=" flex-col gap-4 px-4 pb-4 lg:hidden m-auto ml-[70px]">
+    <a href="#">Как покупать/</a>
+    <a href="./s3.html">Распродажи/</a>
+    <a href="./s4.html">Цены/</a>
+    <a href="./s5.html">Помощь/</a>
+   <div class="ml-[50px]"> <a href="./s6.html">Бонусы/</a>
+    <a href="#">Блог/</a>
+    <a href="#">Магазины/</a></div>
+  </div>
+</header>
+<div class="p-[10px]">
+    <section class="max-w-[1300px] mx-auto rounded-[40px] bg-gradient-to-r from-[#5B52A3] to-[#40B8EA] overflow-hidden relative min-h-[350px] flex items-center shadow-xl mt-[50px]">
         <div class="grid grid-cols-1 md:grid-cols-2 w-full items-center px-8 md:px-16 gap-10">
             <div class="text-white space-y-6 text-center md:text-left z-10">
                 <nav class="text-[10px] opacity-70 font-bold uppercase tracking-widest flex justify-center md:justify-start space-x-2">
                     <span>Главная</span> <span>/</span> <span>Как покупать</span>
                 </nav>
-                <h1 class="text-3xl md:text-4xl font-black  w-[700px]">
+                <h1 class="text-3xl md:text-4xl font-black  lg:w-[700px]">
                     Научим покупать в Великобритании!
                 </h1>
                 <p class="text-lg opacity-90 font-medium">
@@ -42,9 +77,9 @@
 
            
         </div>
-    </section>
+    </section></div>
 
-    <section class="max-w-5xl mx-auto">
+    <section class="max-w-5xl mx-auto mt-[70px]">
         <h2 class="text-3xl md:text-4xl font-black mb-16">Покупать в Великобритании очень просто</h2>
         
         <div class="space-y-20">

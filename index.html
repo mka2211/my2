@@ -9,17 +9,54 @@
 </head>
 
 <body>
-    <section class="">
-        <div class="flex max-w-[1300px] m-auto justify-between items-center p-4">
-            <div> <a href="#"><img src="./src/Лого.png" alt=""></a> </div>
-            <div class="lg:flex hidden gap-6"> <a href="./src/s2.html">Как покупать</a> <a href="./src/s3.html">Распродажи</a> <a href="./src/s4.html">Цены</a>
-                <a href="./src/s5.html">Помощь</a> <a href="">Бонусы </a> <a href="">Блог</a> <a href=""> Магазины</a> </div>
-            <div class=" flex items-center gap-5"><img c src="./src/Вход.png" alt=""
-                    class="w-[73px] h-[28px] lg:block hidden"> <button
-                    class="bg-[#00D981] text-[white] p-4 rounded-[36px] w-[170px] h-[58px]">Связаться с нами</button>
-            </div>
-        </div>
-    </section>
+  
+<header class="bg-white shadow">
+  <div class="max-w-[1300px] mx-auto flex justify-between items-center p-4">
+
+ 
+    <a href="#">
+      <img src="./src/Лого.png" alt="logo" class="h-10">
+    </a>
+
+    <nav class="hidden lg:flex gap-6 font-medium">
+      <a href="./src/s2.html">Как покупать</a>
+      <a href="./src/s3.html">Распродажи</a>
+      <a href="./src/s4.html">Цены</a>
+      <a href="./src/s5.html">Помощь</a>
+      <a href="./src/s6.html">Бонусы</a>
+      <a href="#">Блог</a>
+      <a href="#">Магазины</a>
+    </nav>
+
+  
+    <div class="flex items-center gap-4">
+
+     
+      <img src="./src/Вход.png" alt="login" class="hidden lg:block w-[73px] h-[28px]">
+
+    
+      <button class="bg-[#00D981] text-white px-6 py-3 rounded-full">
+        Связаться
+      </button>
+
+    
+      <button id="menuBtn" class="lg:hidden text-2xl">
+        ☰
+      </button>
+    </div>
+
+  </div>
+
+  <div id="mobileMenu" class=" flex-col gap-4 px-4 pb-4 lg:hidden m-auto ml-[70px]">
+    <a href="./src/s2.html">Как покупать/</a>
+    <a href="./src/s3.html">Распродажи/</a>
+    <a href="./src/s4.html">Цены/</a>
+    <a href="./src/s5.html">Помощь/</a>
+   <div class="ml-[50px]"> <a href="./src/s6.html">Бонусы/</a>
+    <a href="#">Блог/</a>
+    <a href="#">Магазины/</a></div>
+  </div>
+</header>
     <div class="p-[10px]"><section>
         <div class="bg-gradient-to-r from-[#5B52A3] to-[#40B8EA] 
               w-full max-w-[1400px] 
