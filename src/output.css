@@ -418,6 +418,9 @@
   .h-48 {
     height: calc(var(--spacing) * 48);
   }
+  .h-52 {
+    height: calc(var(--spacing) * 52);
+  }
   .h-64 {
     height: calc(var(--spacing) * 64);
   }
@@ -969,6 +972,9 @@
   }
   .bg-\[\#00D981\] {
     background-color: #00D981;
+  }
+  .bg-\[\#55C7F0\] {
+    background-color: #55C7F0;
   }
   .bg-\[\#F0F7FF\] {
     background-color: #F0F7FF;
@@ -1647,6 +1653,13 @@
     &:hover {
       @media (hover: hover) {
         background-color: color-mix(in oklab, #8B5CF6 10%, transparent);
+      }
+    }
+  }
+  .hover\:bg-\[\#42b5de\] {
+    &:hover {
+      @media (hover: hover) {
+        background-color: #42b5de;
       }
     }
   }
