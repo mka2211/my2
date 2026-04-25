@@ -432,6 +432,9 @@
   .h-3 {
     height: calc(var(--spacing) * 3);
   }
+  .h-3\.5 {
+    height: calc(var(--spacing) * 3.5);
+  }
   .h-4 {
     height: calc(var(--spacing) * 4);
   }
@@ -495,6 +498,9 @@
   .h-\[200px\] {
     height: 200px;
   }
+  .h-\[220px\] {
+    height: 220px;
+  }
   .h-\[400px\] {
     height: 400px;
   }
@@ -536,6 +542,9 @@
   }
   .w-3 {
     width: calc(var(--spacing) * 3);
+  }
+  .w-3\.5 {
+    width: calc(var(--spacing) * 3.5);
   }
   .w-4 {
     width: calc(var(--spacing) * 4);
@@ -787,6 +796,9 @@
   .gap-1 {
     gap: calc(var(--spacing) * 1);
   }
+  .gap-1\.5 {
+    gap: calc(var(--spacing) * 1.5);
+  }
   .gap-2 {
     gap: calc(var(--spacing) * 2);
   }
@@ -1003,6 +1015,9 @@
   .border-\[\#00D99A\] {
     border-color: #00D99A;
   }
+  .border-\[\#00D981\] {
+    border-color: #00D981;
+  }
   .border-\[\#3B82F6\] {
     border-color: #3B82F6;
   }
@@ -1014,6 +1029,9 @@
   }
   .border-\[\#E0EEFF\] {
     border-color: #E0EEFF;
+  }
+  .border-\[red\] {
+    border-color: red;
   }
   .border-blue-100 {
     border-color: var(--color-blue-100);
@@ -1492,6 +1510,9 @@
   .text-\[\#00D99A\]\/20 {
     color: color-mix(in oklab, #00D99A 20%, transparent);
   }
+  .text-\[\#00D981\] {
+    color: #00D981;
+  }
   .text-\[\#00D992\] {
     color: #00D992;
   }
@@ -1509,6 +1530,9 @@
   }
   .text-\[\#8B5CF6\] {
     color: #8B5CF6;
+  }
+  .text-\[red\] {
+    color: red;
   }
   .text-\[w\] {
     color: w;
@@ -1781,6 +1805,13 @@
       }
     }
   }
+  .hover\:border-\[\#00D981\] {
+    &:hover {
+      @media (hover: hover) {
+        border-color: #00D981;
+      }
+    }
+  }
   .hover\:border-blue-400 {
     &:hover {
       @media (hover: hover) {
@@ -1900,6 +1931,13 @@
     &:hover {
       @media (hover: hover) {
         color: #00D99A;
+      }
+    }
+  }
+  .hover\:text-\[\#00D981\] {
+    &:hover {
+      @media (hover: hover) {
+        color: #00D981;
       }
     }
   }
@@ -2342,6 +2380,11 @@
   .lg\:grid-cols-2 {
     @media (width >= 64rem) {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .lg\:grid-cols-3 {
+    @media (width >= 64rem) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
   }
   .lg\:grid-cols-4 {
